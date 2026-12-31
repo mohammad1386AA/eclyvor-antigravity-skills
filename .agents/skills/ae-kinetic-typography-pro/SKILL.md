@@ -2,6 +2,7 @@
 name: ae-kinetic-typography-pro
 description: Builds professional kinetic typography in After Effects - text animators, per-character/word reveal hierarchy, mask wipes, overshoot springs, beat-synced word timing, and readable type layout for social/ads. Covers setup, animation recipes and performance/kerning checks.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # AE Kinetic Typography Pro
 

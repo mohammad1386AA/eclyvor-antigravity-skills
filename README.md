@@ -14,6 +14,18 @@ Attach this repository to Antigravity and it loads all 126 skills from the `main
 
 ---
 
+> ## 🧭 Always-on — AGENTS.md Global Anti-AI Taste Constitution
+>
+> **Root [`AGENTS.md`](./AGENTS.md) is the repo's mandatory, always-on taste layer.** Every video, edit, motion piece, audio mix, thumbnail and website Antigravity builds from this repo reads it **automatically** — you do **not** need to invoke `/human-editor-anti-ai-taste` for it to apply.
+>
+> - **Prime Directive:** every deliverable must feel directed and finished by a taste-driven human studio editor/designer — never like a default LLM/AI template.
+> - **Hard blacklists** for video/motion (corporate synth beds, metronome 2–3s cuts, neon glow blobs, RGB-split spam, boxed centered captions, ungraded flatness / plastic skin, rotation-metadata hacks) and for web/UI (purple-indigo gradients, neon orbs, Inter/Roboto monotony, symmetric 3-card grids, "Unleash the power of AI…" hero copy, "John Doe" testimonials).
+> - **Mandatory craft injections:** name one concrete creative reference mood, break symmetry twice per deliverable, layer 3+ sensory details, and rotate palette / font pair / transitions / hook every time.
+> - **8-point pass/fail pre-delivery self-audit** (native aspect ratio without `-90°` rotation metadata, −14 LUFS & ≤ −1.0 dBFS peak, zero AI-slop clichés, real texture, asymmetric pacing, and the senior creative-director test).
+> - **No-exception rule:** whenever any skill under `.agents/skills/` runs, `AGENTS.md` overrides generic defaults. The 26 highest-traffic core skills carry a **Global Taste Rule** pointer to it at the top.
+
+---
+
 ## Part A — Curated skills (16)
 
 ### Cross-cutting craft — video & web
@@ -218,6 +230,7 @@ Antigravity automatically discovers any folder shaped like:
 - Folder names are lowercase kebab-case and match the `name:` in each `SKILL.md` frontmatter.
 - Companion reference documents and license files stay inside the same skill folder; they do not affect discovery.
 - Keep this repo connected on the `main` branch — every push is picked up on the next sync, with no manual upload.
+- **`AGENTS.md` at the repo root is the session-wide instruction file:** it is read automatically for the whole workspace and applies to every generation, independently of which skill (if any) is invoked. Skills set the technique; `AGENTS.md` sets the taste floor.
 
 ## Updating the pack
 

@@ -2,6 +2,7 @@
 name: automotive-car-edit-cinema
 description: Edits car films and automotive reels (reveal, roll-by, rolling shots, engine detail, drift/hype) with engine sound design, speed-ramp and whip transitions, cool teal-steel grades and a synced beat-cut rhythm. Use for dealership, detailing, tuner and car-community videos.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Automotive Car Edit Cinema
 

@@ -2,6 +2,7 @@
 name: phonk-bass-drop-cut-timing
 description: Times cuts to phonk/drift/house bass drops and cowbell hooks - BPM-to-frames math, drop detection, cut-on-cowbell patterns, speed-ramp sync, and sub-bass-safe mixing. Use for car edits, gym edits and phonk-style reels.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Phonk Bass-Drop Cut Timing
 

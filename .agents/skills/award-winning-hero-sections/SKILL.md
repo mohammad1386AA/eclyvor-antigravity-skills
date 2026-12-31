@@ -2,6 +2,7 @@
 name: award-winning-hero-sections
 description: Designs distinctive, high-craft landing hero sections that avoid AI-template clichés - asymmetric layouts, editorial typography, real composition (grid, scale contrast, negative space), motion restraint and above-the-fold copy. Use when building or redesigning the first screen of a site.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Award-Winning Hero Sections
 

@@ -5,6 +5,7 @@ description: >-
   and interactive web demos. Use when asked to design or build a website,
   portfolio, store demo, or landing page. Don't use for backend APIs or video editing.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Luxury Web Design Skill
 

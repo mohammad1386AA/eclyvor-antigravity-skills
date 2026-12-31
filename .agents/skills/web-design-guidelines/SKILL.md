@@ -6,6 +6,7 @@ metadata:
   version: "1.1.0"
   argument-hint: <file-or-pattern>
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Web Interface Guidelines
 

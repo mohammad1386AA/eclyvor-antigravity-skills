@@ -2,6 +2,7 @@
 name: tiktok-shop-ugc-ad
 description: Scripts and edits UGC-style TikTok Shop / Reels product ads that feel native - problem-hook-demo-CTA structure, 9:16 compliance-safe text zones, testimonial framing, b-roll shot list, and disclosure requirements. Use for affiliate or brand product videos.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # TikTok Shop UGC Ad
 

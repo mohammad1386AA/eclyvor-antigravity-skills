@@ -2,6 +2,7 @@
 name: luxury-perfume-watch-ad
 description: Edits luxury fragrance, watch and jewelry ads in a dark, slow, obsidian-gold aesthetic - macro liquid/glass shots, restrained pacing, deep shadow lighting notes, elegant serif type and a copy tone that sells desire not features. Use for premium product spots and luxury reels.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Luxury Perfume & Watch Ad
 

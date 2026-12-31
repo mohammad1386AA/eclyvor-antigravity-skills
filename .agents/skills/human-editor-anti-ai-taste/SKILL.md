@@ -9,6 +9,7 @@ description: >-
   human editor signatures (rhythm, J/L cuts, organic grain, light/foley),
   editorial web taste, and a mandatory 10-point pre-flight self-critique.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Human Editor — Anti-AI Taste
 

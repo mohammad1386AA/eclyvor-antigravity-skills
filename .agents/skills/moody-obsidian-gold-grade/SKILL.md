@@ -2,6 +2,7 @@
 name: moody-obsidian-gold-grade
 description: Creates a dark, moody "obsidian + gold" luxury grade - deep neutral blacks, warm gold highlights, controlled skin, low saturation environment, soft highlight roll-off and subtle glow. Use for luxury brand films, watch/perfume ads, fashion and dark-theme promos.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Moody Obsidian-Gold Grade
 

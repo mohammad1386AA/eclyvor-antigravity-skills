@@ -2,6 +2,7 @@
 name: anti-slop-visual-qc-review
 description: Runs a final anti-"AI slop" visual QC review on videos, thumbnails and landing pages - specific tells to flag (neon gradients, centered glass cards, emoji captions, metronome cuts, dead audio, template typography, generic stock), a 10-point critique and concrete fixes before delivery.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Anti-Slop Visual QC Review
 

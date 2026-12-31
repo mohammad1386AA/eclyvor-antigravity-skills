@@ -9,6 +9,7 @@ description: >-
   transitions, velocity/Phonk edit effects, zoom punch, beat-synced flashes or
   motion effects.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # CapCut-Style Viral Transitions & Effects
 

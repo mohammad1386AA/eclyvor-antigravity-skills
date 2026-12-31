@@ -6,6 +6,7 @@ description: >-
   add transitions, sound design, or viral meme timing to video clips.
   Don't use for static websites or plain text documents.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Viral Short-Form Video Editing Skill
 

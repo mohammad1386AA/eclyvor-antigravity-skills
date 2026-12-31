@@ -2,6 +2,7 @@
 name: hook-first-3-seconds
 description: Designs and edits the opening 0-3 seconds of a short-form video (Reels/TikTok/Shorts) so the viewer stops scrolling - triple hook (visual + spoken + on-screen text), frame-accurate timing tables, punch-in and pattern-interrupt recipes, hook A/B variants. Use when a video starts slow or retention drops in the first 3 seconds.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Hook-First 3 Seconds
 

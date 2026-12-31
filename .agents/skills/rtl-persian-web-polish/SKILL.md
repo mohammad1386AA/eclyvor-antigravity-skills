@@ -8,6 +8,7 @@ description: >-
   LTR template to RTL, or when Persian text breaks alignment, direction, wrapping
   or readability.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # RTL Persian Web Polish
 

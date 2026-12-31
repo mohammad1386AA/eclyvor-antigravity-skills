@@ -2,6 +2,7 @@
 name: dark-luxury-landing-pages
 description: Builds dark, luxury landing pages with an obsidian-gold system - palette tokens, glass panels, serif+grotesque pairing, hairline borders, restrained motion, section rhythm and mobile polish. Use for premium services, agencies, product launches and portfolio sites.
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # Dark Luxury Landing Pages
 

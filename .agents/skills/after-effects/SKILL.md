@@ -19,6 +19,7 @@ metadata:
   category: content
   tags: "after-effects, motion-graphics, vfx, scripting, extendscript, saas-ui, 3d-kinetic"
 ---
+> **Global Taste Rule:** Always enforce root [AGENTS.md](../../../AGENTS.md) — anti-AI-slop, asymmetric human pacing, organic texture, zero template clichés.
 
 # After Effects
 
