@@ -1,6 +1,6 @@
 # ECLYVOR Antigravity Skills
 
-A curated pack of **15 skills for Google Antigravity** — custom skills built for this workspace plus high-signal open-source skills for video editing, motion graphics and web design.
+A curated pack of **16 skills for Google Antigravity** — custom skills built for this workspace plus high-signal open-source skills for video editing, motion graphics and web design.
 
 Every skill lives at the standard discovery path:
 
@@ -8,9 +8,15 @@ Every skill lives at the standard discovery path:
 .agents/skills/<skill-name>/SKILL.md
 ```
 
-Attach this repository to Antigravity and it loads all 15 skills from the `main` branch automatically. In chat, invoke a skill by its slash command (for example `/luxury-web-design`, `/capcut-viral-transitions`, `/frontend-design`, `/after-effects`).
+Attach this repository to Antigravity and it loads all 16 skills from the `main` branch automatically. In chat, invoke a skill by its slash command (for example `/human-editor-anti-ai-taste`, `/luxury-web-design`, `/capcut-viral-transitions`, `/frontend-design`, `/after-effects`).
 
 ---
+
+## Cross-cutting craft — video & web
+
+| Skill | Slash command | What it does | Source & license |
+| --- | --- | --- | --- |
+| **Human Editor — Anti-AI Taste** | `/human-editor-anti-ai-taste` | Flagship anti-AI-slop skill for video editing, motion graphics and web/UI: the blacklist (neon gradients, centered glowing cards, metronome cuts, emoji captions, dead-clean audio), real human editor signatures (asymmetric rhythm, J/L cuts, 16mm grain, halation, handheld micro-breathing, light/foley integration, editorial typography), human web taste, and a mandatory 10-point pre-flight self-critique. | Original skill authored for this repo |
 
 ## Web design, UI/UX & frontend
 
@@ -60,5 +66,5 @@ Antigravity automatically discovers any folder shaped like:
 ## Credits & licenses
 
 - All third-party skills remain under their original licenses; each skill folder keeps the upstream `LICENSE` / `LICENSE.txt` (and `NOTICE.md` where provided).
-- Original skills in this repo: `luxury-web-design`, `viral-shortform-editing`, `rtl-persian-web-polish`, `capcut-viral-transitions`.
+- Original skills in this repo: `human-editor-anti-ai-taste`, `luxury-web-design`, `viral-shortform-editing`, `rtl-persian-web-polish`, `capcut-viral-transitions`.
 - Upstream repositories: [anthropics/skills](https://github.com/anthropics/skills) · [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) · [emilkowalski/skills](https://github.com/emilkowalski/skills) · [Vector-Prompt/after-effects-skill](https://github.com/Vector-Prompt/after-effects-skill) · [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills) · [JosiahSiegel/claude-plugin-marketplace](https://github.com/JosiahSiegel/claude-plugin-marketplace) · [iamaanahmad/agents-video-editing-skills](https://github.com/iamaanahmad/agents-video-editing-skills) · [calesthio/generative-media-skills](https://github.com/calesthio/generative-media-skills)
